@@ -10,6 +10,13 @@ return {
         max_devices = 1,
         SLOT = "1"
     },
+["ERENXMENTAL2"] = {
+        type = "DEMO",
+        expiry = "2027-11-11",
+        valid = true,
+        max_devices = 1,
+        SLOT = "1"
+    },
 ["EREN_93"] = {
         type = "DEMO",
         expiry = "2027-11-11",
